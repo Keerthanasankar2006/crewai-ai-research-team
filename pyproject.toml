@@ -1,0 +1,11 @@
+[project]
+name = "crew-pro-1-ai-research"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "crewai>=1.15.50",
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.4",
+]
